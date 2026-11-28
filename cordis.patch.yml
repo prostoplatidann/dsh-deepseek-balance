@@ -1,0 +1,4 @@
+# Bundle layer: inserting the row is enough — the Client half registers the chip.
+- insert:
+    - id: deepseek-balance
+      name: '@local/dsh-deepseek-balance'

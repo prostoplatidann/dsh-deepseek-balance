@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none" role="img" aria-label="Sidebar with a balance chip beside the New chat button, shown enlarged">
+  <rect width="640" height="300" rx="24" fill="#eef2f8"/>
+
+  <rect x="60" y="52" width="210" height="196" rx="18" fill="#ffffff" stroke="#dde3ee" stroke-width="1.5"/>
+  <rect x="78" y="80" width="98" height="26" rx="9" fill="#eef2f8"/>
+  <path d="M92 93h10M97 88v10" stroke="#6b7a90" stroke-width="2" stroke-linecap="round"/>
+  <rect x="200" y="90" width="34" height="6" rx="3" fill="#a8b4c8"/>
+
+  <rect x="178" y="72" width="80" height="42" rx="21" stroke="#4d6bfe" stroke-width="2"/>
+  <rect x="188" y="80" width="60" height="26" rx="13" fill="#f4f7ff" stroke="#c3d0f7" stroke-width="1.5"/>
+  <circle cx="199" cy="93" r="6" stroke="#4d6bfe" stroke-width="1.5"/>
+  <path d="M196.5 90.5 199 93.2l2.5-2.7M199 93.2v3.6M197 93.9h4" stroke="#4d6bfe" stroke-width="1.2" stroke-linecap="round"/>
+  <rect x="209" y="90" width="14" height="6" rx="3" fill="#8fa0bb"/>
+  <rect x="226" y="90" width="16" height="6" rx="3" fill="#c3cbd9"/>
+
+  <rect x="78" y="128" width="174" height="12" rx="6" fill="#e9edf5"/>
+  <rect x="78" y="150" width="140" height="12" rx="6" fill="#e9edf5"/>
+  <rect x="78" y="172" width="160" height="12" rx="6" fill="#e9edf5"/>
+  <rect x="78" y="194" width="118" height="12" rx="6" fill="#e9edf5"/>
+
+  <path d="M258 112c26-14 54-10 72 8" stroke="#4d6bfe" stroke-width="2" stroke-linecap="round"/>
+  <path d="M330 120l14 1-6 13z" fill="#4d6bfe"/>
+
+  <rect x="352" y="64" width="228" height="172" rx="18" fill="#ffffff" stroke="#dde3ee" stroke-width="1.5"/>
+  <rect x="374" y="118" width="184" height="60" rx="30" fill="#f4f7ff" stroke="#4d6bfe" stroke-width="2"/>
+  <circle cx="404" cy="148" r="14" stroke="#4d6bfe" stroke-width="2.4"/>
+  <path d="M398 140.5 404 147l6-6.5M404 147v9M399.5 149.5h9M399.5 153.5h9" stroke="#4d6bfe" stroke-width="2" stroke-linecap="round"/>
+  <rect x="428" y="144" width="26" height="8" rx="4" fill="#7d89a0"/>
+  <rect x="458" y="144" width="8" height="8" rx="4" fill="#7d89a0"/>
+  <rect x="470" y="144" width="26" height="8" rx="4" fill="#7d89a0"/>
+  <rect x="500" y="144" width="26" height="8" rx="4" fill="#b9c2d2"/>
+</svg>

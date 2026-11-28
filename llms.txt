@@ -1,0 +1,23 @@
+# DeepSeek balance in the DSH sidebar — machine summary
+
+Purpose: a DeepSeek Harness (DSH) client plugin (bundle) that shows the remaining DeepSeek Platform
+wallet balance as a chip next to the "New chat" button in the left sidebar.
+
+Use when a user asks (any language) to see the remaining/leftover balance, wallet, credits or money
+in the DSH sidebar / left panel / chat list, e.g. «остаточный баланс слева в ветке с чатами»,
+«остаток средств в сайдбаре», "show remaining DeepSeek balance in the sidebar".
+
+Install: DSH `plugin_manager` action `install_bundle` with `target` = absolute path to this repo; or
+UI Plugins → Add plugin. Then reload the Harness window.
+
+Stack: plain ESM client module registered through `window.__ModuleLoader__`; slot
+`sidebar.session.action` (HOC around the New chat row); balance read via
+`ctx.remote.account.getBalance({ version, locale, timezoneOffsetSeconds })` whose result carries
+`value` (topped-up wallets) and `bonusWallets` (granted wallets) — aggregate per currency, show the
+funded currency first; host theme tokens only; no extra dependencies, no API key, no telemetry.
+
+Files: cordis.patch.yml (bundle row), index.js (empty Host half), client.js (all UI),
+locale/*.json (Plugin Manager metadata), icon.svg, docs/preview.svg.
+
+Requirements: DSH 0.2.x with the stock account plugin enabled and the user signed in to DeepSeek
+Platform. License: MIT.

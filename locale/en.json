@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek balance",
+    "description": "Shows the remaining DeepSeek Platform wallet balance beside the New chat button in the left sidebar. The chip adds the topped-up and the granted balance for each account currency, updates when the window regains focus or the account changes, and re-reads the balance when you click it. The hover hint lists both sums separately.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}
